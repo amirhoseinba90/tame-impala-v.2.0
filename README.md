@@ -36,4 +36,4 @@ python3 -m http.server 8000
 Then visit http://localhost:8000.
 
 ## Credits
-Made by AmirHossein, github.com/amirhoseinba90
+Made by (github.com/amirhoseinba90)[AmirHossein]
