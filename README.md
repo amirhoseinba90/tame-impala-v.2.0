@@ -4,7 +4,7 @@ A visual guide to Tame Impala: the story of Kevin Parker, five studio albums fro
 
 ## Live Demo
 
-https://amirhoseinba90.github.io/tame-impala-v.2.0/
+[Live Demo](https://amirhoseinba90.github.io/tame-impala-v.2.0/)
 
 ## Features
 
