@@ -32,11 +32,8 @@ assets/fonts/
 ## Run Locally
 
 Open `index.html` in a browser, or serve the folder with any static server:
-
-```bash
 python3 -m http.server 8000
-
 Then visit http://localhost:8000.
 
-Credits
+## Credits
 Made by AmirHossein, github.com/amirhoseinba90
